@@ -1,0 +1,70 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to your Qolsys panel",
+        "description": "Enable the 3rd party connections on the panel first (Settings > Advanced Settings > Installation > Devices > Wi-Fi Devices > 3rd Party Connections) and copy the secure token it displays.",
+        "data": {
+          "host": "Panel host or IP address",
+          "port": "Control4 port",
+          "token": "Secure token",
+          "device_name": "Name"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to the panel; check the host, port and token."
+    },
+    "abort": {
+      "already_configured": "This panel is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Qolsys Gateway options",
+        "data": {
+          "panel_user_code": "Panel user code (used to disarm and arm with secure arming)",
+          "ha_user_code": "Code to ask in Home Assistant (defaults to the panel user code)",
+          "code_arm_required": "Require a code to arm",
+          "code_disarm_required": "Require a code to disarm",
+          "code_trigger_required": "Require a code to trigger the alarm",
+          "default_trigger_command": "Alarm type triggered by the generic trigger action",
+          "arm_away_exit_delay": "Exit delay when arming away",
+          "arm_stay_exit_delay": "Exit delay when arming home",
+          "arm_away_bypass": "Bypass open sensors when arming away",
+          "arm_stay_bypass": "Bypass open sensors when arming home",
+          "default_sensor_device_class": "Default device class for unknown sensor types",
+          "enable_static_sensors_by_default": "Enable sensors that never report updates by default"
+        }
+      }
+    },
+    "error": {
+      "ha_code_without_panel_code": "A panel user code is needed to use a different code in Home Assistant.",
+      "code_required_without_panel_code": "The panel can only check the code on disarm; set a panel user code to require one here."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "last_error": {
+        "name": "Last error"
+      }
+    }
+  },
+  "services": {
+    "trigger": {
+      "name": "Trigger alarm",
+      "description": "Triggers the alarm of the partition with a specific alarm type.",
+      "fields": {
+        "alarm_type": {
+          "name": "Alarm type",
+          "description": "The type of alarm to trigger; defaults to the configured default."
+        },
+        "code": {
+          "name": "Code",
+          "description": "The code, if one is required to trigger the alarm."
+        }
+      }
+    }
+  }
+}
