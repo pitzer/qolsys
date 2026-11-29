@@ -1,0 +1,16 @@
+trigger:
+  target:
+    entity:
+      integration: qolsysgw
+      domain: alarm_control_panel
+  fields:
+    alarm_type:
+      selector:
+        select:
+          options:
+            - police
+            - fire
+            - auxiliary
+    code:
+      selector:
+        text:

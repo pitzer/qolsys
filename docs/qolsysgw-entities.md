@@ -10,9 +10,8 @@ much of the information provided through the panel as possible.
 > easily build a sensor to track an attribute of another sensor; for instance,
 > if you wish to have a sensor giving you the description of the last error
 > raised by Qolsys Gateway, which is available as attribute `desc` on the
-> sensor `qolsys_panel_last_error` (the `qolsys_panel` prefix being the
-> default panel unique ID, which you might have changed in the `qolsysgw`
-> configuration), you could use the following YAML code in your Home Assistant
+> sensor `sensor.qolsys_panel_last_error` (the `qolsys_panel` prefix being
+> the name you gave the device when setting up the integration), you could use the following YAML code in your Home Assistant
 > configuration:
 >
 > ```yaml
@@ -28,11 +27,10 @@ attributes.
 
 ## Qolsys State
 
-A `sensor` entity will be provided for each instance of `qolsysgw`,
-keeping track of the errors raised by the Gateway itself. The name
-of the sensor will be in the format `{panel_unique_id}_last_error`
-(default `qolsys_panel_last_error`) and will use the `timestamp`
-device class, its value being the date of the last error raised by
+A diagnostic `sensor` entity will be provided for each configured panel,
+keeping track of the errors raised by the integration itself. Its name is
+`Last error` (default entity id `sensor.qolsys_panel_last_error`) and it
+uses the `timestamp` device class, its value being the date of the last error raised by
 the Gateway.
 
 The following attributes are provided:
