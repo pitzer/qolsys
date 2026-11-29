@@ -1,5 +1,5 @@
 {
-  "domain": "qolsysgw",
+  "domain": "qolsys",
   "name": "Qolsys Gateway",
   "codeowners": ["@pitzer"],
   "config_flow": true,

@@ -1,6 +1,6 @@
 """Constants for the Qolsys Gateway integration."""
 
-DOMAIN = "qolsysgw"
+DOMAIN = "qolsys"
 
 DEFAULT_PORT = 12345
 DEFAULT_DEVICE_NAME = "Qolsys Panel"

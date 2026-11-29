@@ -34,7 +34,7 @@ body:
   - type: input
     id: gw_version
     attributes:
-      label: Version of qolsysgw
+      label: Version of the integration
       description: This is needed to identify issues that are specific to a version
     validations:
       required: true
@@ -64,7 +64,7 @@ body:
       description: |
         To understand what happened for the bug, we need `DEBUG` logs that show clearly the issue or what lead to it.
         By adding the `log_level` configuration parameter to `DEBUG` in your apps.yaml file, you will be able to grab
-        that data, and provide it under here. Your apps.yaml configuration for `qolsysgw` should then look
+        that data, and provide it under here. Your Qolsys Gateway integration configuration should then look
         like something like this:
 
         ```yaml
@@ -75,7 +75,7 @@ body:
           ...
         ```
 
-        You then will be able to find the `qolsysgw` logs by looking at the AppDaemon logs.
+        You then will be able to find the `qolsys` logs in the Home Assistant logs.
 
         If relevant to your bug, please also add logs of Home Assistant.
     validations:

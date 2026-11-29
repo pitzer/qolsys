@@ -1,4 +1,4 @@
 [flake8]
 ignore = E501,W504
 per-file-ignores =
-    custom_components/qolsysgw/config_flow.py: E131
+    custom_components/qolsys/config_flow.py: E131

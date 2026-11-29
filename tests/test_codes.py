@@ -1,8 +1,8 @@
 import pytest
 
-from custom_components.qolsysgw.qolsys.codes import resolve_panel_code
-from custom_components.qolsysgw.qolsys.exceptions import InvalidUserCodeException
-from custom_components.qolsysgw.qolsys.exceptions import MissingUserCodeException
+from custom_components.qolsys.qolsys.codes import resolve_panel_code
+from custom_components.qolsys.qolsys.exceptions import InvalidUserCodeException
+from custom_components.qolsys.qolsys.exceptions import MissingUserCodeException
 
 
 def test_panel_code_used_when_configured():

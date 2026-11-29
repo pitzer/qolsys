@@ -3,7 +3,7 @@ from unittest.mock import AsyncMock, patch
 from homeassistant import config_entries
 from homeassistant.data_entry_flow import FlowResultType
 
-from custom_components.qolsysgw.const import DOMAIN
+from custom_components.qolsys.const import DOMAIN
 
 USER_INPUT = {'host': 'panel', 'port': 12345, 'token': 'tok',
               'device_name': 'Qolsys Panel'}
@@ -14,9 +14,9 @@ async def test_user_flow_creates_entry(hass):
         DOMAIN, context={'source': config_entries.SOURCE_USER})
     assert result['type'] == FlowResultType.FORM
 
-    with patch('custom_components.qolsysgw.config_flow.check_connection',
+    with patch('custom_components.qolsys.config_flow.check_connection',
                AsyncMock()), \
-            patch('custom_components.qolsysgw.async_setup_entry',
+            patch('custom_components.qolsys.async_setup_entry',
                   return_value=True):
         result = await hass.config_entries.flow.async_configure(
             result['flow_id'], USER_INPUT)
@@ -29,7 +29,7 @@ async def test_user_flow_connection_error(hass):
     result = await hass.config_entries.flow.async_init(
         DOMAIN, context={'source': config_entries.SOURCE_USER})
 
-    with patch('custom_components.qolsysgw.config_flow.check_connection',
+    with patch('custom_components.qolsys.config_flow.check_connection',
                AsyncMock(side_effect=OSError)):
         result = await hass.config_entries.flow.async_configure(
             result['flow_id'], USER_INPUT)

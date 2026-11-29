@@ -61,7 +61,7 @@ The following attributes are provided:
   the same error happening one after the other, since this value will
   be updated)
 - `disarm_failed`: the number of failures to disarm the panel since
-  it was last armed, or since `qolsysgw` was started
+  it was last armed, or since `qolsys` was started
 
 ## Qolsys Sensor
 
