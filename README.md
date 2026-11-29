@@ -1,10 +1,10 @@
-# Qolsys Gateway - `qolsysgw`
+# Qolsys Gateway - `qolsys`
 
 [![hacs](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz)
 ![build](https://github.com/pitzer/qolsys/actions/workflows/build.yaml/badge.svg)
 ![validation](https://github.com/pitzer/qolsys/actions/workflows/hacs-validation.yaml/badge.svg)
 
-Qolsys Gateway (`qolsysgw`) is a custom [Home Assistant][hass] integration
+Qolsys Gateway (`qolsys`) is a custom [Home Assistant][hass] integration
 for Qolsys IQ Panels ([2][qolsys-panel-2], [2+][qolsys-panel-2-plus] or
 [4][qolsys-panel-4]). It talks directly to the panel over its local Control4
 interface: **no MQTT broker and no AppDaemon are needed**.
@@ -31,7 +31,7 @@ panel (`local_push`).
 
 ### Manually
 
-Copy the `custom_components/qolsysgw` directory of this repository to the
+Copy the `custom_components/qolsys` directory of this repository to the
 `custom_components` directory of your Home Assistant configuration, and
 restart Home Assistant.
 
@@ -125,7 +125,7 @@ Use **Configure** on the integration to change:
 
 ### Services
 
-`qolsysgw.trigger` triggers the alarm of a partition with a specific
+`qolsys.trigger` triggers the alarm of a partition with a specific
 `alarm_type` (`police`, `fire` or `auxiliary`) and an optional `code`.
 
 ## Development
@@ -137,12 +137,12 @@ pytest
 ```
 
 The Qolsys protocol implementation lives in
-`custom_components/qolsysgw/qolsys/` and does not depend on Home Assistant.
+`custom_components/qolsys/qolsys/` and does not depend on Home Assistant.
 
 ## Other documentation
 
 - [The known Qolsys Panel interactions](./docs/qolsys-panel-interactions.md)
-- [Qolsys Gateway's entities](./docs/qolsysgw-entities.md)
+- [Qolsys Gateway's entities](./docs/qolsys-entities.md)
 
 ## Acknowledgements and thanks
 

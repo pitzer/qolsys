@@ -5,8 +5,8 @@ import pytest
 from homeassistant.exceptions import ServiceValidationError
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
-from custom_components.qolsysgw.const import DOMAIN
-from custom_components.qolsysgw.qolsys.events import QolsysEvent
+from custom_components.qolsys.const import DOMAIN
+from custom_components.qolsys.qolsys.events import QolsysEvent
 
 SUMMARY = {
     'event': 'INFO',
@@ -57,7 +57,7 @@ async def setup(hass):
             options=options or {},
         )
         entry.add_to_hass(hass)
-        with patch('custom_components.qolsysgw.hub.QolsysSocket', FakeSocket):
+        with patch('custom_components.qolsys.hub.QolsysSocket', FakeSocket):
             assert await hass.config_entries.async_setup(entry.entry_id)
             await hass.async_block_till_done()
         sock = FakeSocket.instance
