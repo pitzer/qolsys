@@ -1,4 +1,4 @@
-"""Base entity for Qolsys Gateway."""
+"""Base entity for Qolsys IQ Panel."""
 from __future__ import annotations
 
 from homeassistant.core import callback

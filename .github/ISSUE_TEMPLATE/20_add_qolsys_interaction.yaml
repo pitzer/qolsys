@@ -75,7 +75,7 @@ body:
       value: |
         To add an interaction, we need data, and I unfortunately do not have data on all the possible sensors.
         By adding the `log_level` configuration parameter to `DEBUG` in your apps.yaml file, you will be able to grab
-        that data for me, and provide it under here. Your Qolsys Gateway integration configuration should then look
+        that data for me, and provide it under here. Your Qolsys IQ Panel integration configuration should then look
         like something like this:
 
         ```yaml

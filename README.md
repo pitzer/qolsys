@@ -1,10 +1,10 @@
-# Qolsys Gateway - `qolsys`
+# Qolsys IQ Panel - `qolsys`
 
 [![hacs](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz)
 ![build](https://github.com/pitzer/qolsys/actions/workflows/build.yaml/badge.svg)
 ![validation](https://github.com/pitzer/qolsys/actions/workflows/hacs-validation.yaml/badge.svg)
 
-Qolsys Gateway (`qolsys`) is a custom [Home Assistant][hass] integration
+Qolsys IQ Panel (`qolsys`) is a custom [Home Assistant][hass] integration
 for Qolsys IQ Panels ([2][qolsys-panel-2], [2+][qolsys-panel-2-plus] or
 [4][qolsys-panel-4]). It talks directly to the panel over its local Control4
 interface: **no MQTT broker and no AppDaemon are needed**.
@@ -27,7 +27,7 @@ panel (`local_push`).
 1. Install [HACS][hacs-install] if you have not already.
 2. In HACS, open the three-dots menu, choose **Custom repositories**, add
    `https://github.com/pitzer/qolsys` with the category **Integration**.
-3. Search for **Qolsys Gateway**, download it and restart Home Assistant.
+3. Search for **Qolsys IQ Panel**, download it and restart Home Assistant.
 
 ### Manually
 
@@ -97,7 +97,7 @@ To enable the feature and get your secure token, you will need to:
 ## Configuration
 
 Go to **Settings > Devices & services > Add integration**, search for
-**Qolsys Gateway** and provide:
+**Qolsys IQ Panel** and provide:
 
 - **Panel host:** hostname or IP address of the panel (a static IP or DHCP
   reservation is recommended).
@@ -142,7 +142,7 @@ The Qolsys protocol implementation lives in
 ## Other documentation
 
 - [The known Qolsys Panel interactions](./docs/qolsys-panel-interactions.md)
-- [Qolsys Gateway's entities](./docs/qolsys-entities.md)
+- [Qolsys IQ Panel integration entities](./docs/qolsys-entities.md)
 
 ## Acknowledgements and thanks
 

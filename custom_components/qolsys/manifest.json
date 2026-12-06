@@ -1,6 +1,6 @@
 {
   "domain": "qolsys",
-  "name": "Qolsys Gateway",
+  "name": "Qolsys IQ Panel",
   "codeowners": ["@pitzer"],
   "config_flow": true,
   "documentation": "https://github.com/pitzer/qolsys",

@@ -1,6 +1,6 @@
-# Qolsys Gateway's entities
+# Qolsys IQ Panel integration entities
 
-Qolsys Gateway creates a number of entities in Home Assistant and provides
+Qolsys IQ Panel creates a number of entities in Home Assistant and provides
 attributes enabling to build automations around your Qolsys Panel with as
 much of the information provided through the panel as possible.
 
@@ -9,7 +9,7 @@ much of the information provided through the panel as possible.
 > entities instead of full-fledged sensors. Home Assistant however allows to
 > easily build a sensor to track an attribute of another sensor; for instance,
 > if you wish to have a sensor giving you the description of the last error
-> raised by Qolsys Gateway, which is available as attribute `desc` on the
+> raised by Qolsys IQ Panel, which is available as attribute `desc` on the
 > sensor `sensor.qolsys_panel_last_error` (the `qolsys_panel` prefix being
 > the name you gave the device when setting up the integration), you could use the following YAML code in your Home Assistant
 > configuration:
