@@ -64,7 +64,7 @@ body:
       description: |
         To understand what happened for the bug, we need `DEBUG` logs that show clearly the issue or what lead to it.
         By adding the `log_level` configuration parameter to `DEBUG` in your apps.yaml file, you will be able to grab
-        that data, and provide it under here. Your Qolsys Gateway integration configuration should then look
+        that data, and provide it under here. Your Qolsys IQ Panel integration configuration should then look
         like something like this:
 
         ```yaml

@@ -22,7 +22,7 @@
   "options": {
     "step": {
       "init": {
-        "title": "Qolsys Gateway options",
+        "title": "Qolsys IQ Panel options",
         "data": {
           "panel_user_code": "Panel user code (used to disarm and arm with secure arming)",
           "ha_user_code": "Code to ask in Home Assistant (defaults to the panel user code)",

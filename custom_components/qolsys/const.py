@@ -1,4 +1,4 @@
-"""Constants for the Qolsys Gateway integration."""
+"""Constants for the Qolsys IQ Panel integration."""
 
 DOMAIN = "qolsys"
 

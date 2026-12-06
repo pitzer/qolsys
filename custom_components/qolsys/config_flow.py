@@ -1,4 +1,4 @@
-"""Config flow for Qolsys Gateway."""
+"""Config flow for Qolsys IQ Panel."""
 from __future__ import annotations
 
 import logging
